@@ -49,7 +49,7 @@ class _ChatsSection extends StatelessWidget {
     Text('Chats', style: Theme.of(context).textTheme.headlineSmall),
     const SizedBox(height: 8), const Text('Your private conversations will appear here.', textAlign: TextAlign.center),
     const SizedBox(height: 20), FilledButton.tonalIcon(onPressed: onGroups, icon: const Icon(Icons.groups_outlined), label: const Text('Open groups'))
-  ]));
+  ])));
 }
 
 class _Section extends StatelessWidget {
